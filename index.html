@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Patient Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Hospital Patient Registration Form</h2>
+
+        <form id="patientForm">
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+
+            <label>Age</label>
+            <input type="number" id="age" required>
+
+            <label>Gender</label>
+            <select id="gender" required>
+                <option value="" disabled selected>Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label>Phone Number</label>
+            <input type="text" id="phone" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Address</label>
+            <textarea id="address" required></textarea>
+
+            <label>Medical Condition</label>
+            <textarea id="condition" required></textarea>
+
+            <label>Doctor Assigned</label>
+            <input type="text" id="doctor" required>
+
+            <!-- FIXED BUTTON (must be inside form and type="submit") -->
+            <button type="submit" id="submitBtn">Register Patient</button>
+        </form>
+
+        <p id="msg"></p>
+    </div>
+
+    <!-- script should be last -->
+    <script src="script.js"></script>
+</body>
+</html>
